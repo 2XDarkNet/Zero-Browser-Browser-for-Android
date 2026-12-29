@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Authentic Chrome Material 3 Dark Palette -->
+    <color name="bg_primary">#1B1C1E</color>
+    <color name="bg_toolbar">#1F1F1F</color>
+    <color name="bg_surface">#242528</color>
+    <color name="bg_surface_elevated">#2B2C30</color>
+    <color name="bg_pill">#303134</color>
+    <color name="bg_icon_circle">#383A3F</color>
+    <color name="bg_chip_selected">#1F375D</color>
+    <color name="text_primary">#E3E3E3</color>
+    <color name="text_secondary">#9AA0A6</color>
+    <color name="icon_tint">#E3E3E3</color>
+    <color name="icon_tint_disabled">#5F6368</color>
+    <color name="accent_blue">#A8C7FA</color>
+    <color name="accent_blue_soft">#28426B</color>
+    <color name="on_accent">#062E6F</color>
+    <color name="divider">#3C4043</color>
+    <color name="incognito_accent">#9AA0A6</color>
+    <color name="graph_line">#A8C7FA</color>
+    <color name="graph_fill">#29A8C7FA</color>
+    <color name="chunk_empty">#3C4043</color>
+    <color name="danger_red">#F2B8B5</color>
+</resources>
